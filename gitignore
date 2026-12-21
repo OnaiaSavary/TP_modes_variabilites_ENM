@@ -1,0 +1,12 @@
+# Seul le notebook étudiant peut être publié : tous les autres sont ignorés
+*.ipynb
+!notebook_students_mode_var.ipynb
+
+# Fichiers générés
+.ipynb_checkpoints/
+__pycache__/
+modes_x_pcs.gif
+
+# Gros fichiers, distribués via la Release « donnees »
+data/era5_tas_monmean_sstgrid.nc
+data/SST_anom.nc
