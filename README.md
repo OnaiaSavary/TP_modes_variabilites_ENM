@@ -11,6 +11,7 @@ Créez un répertoire sur votre ordinateur, ouvrez un terminal dans ce répertoi
 ```bash
 git clone https://github.com/OnaiaSavary/TP_modes_variabilites_ENM.git
 cd TP_modes_variabilites_ENM
+# télécharger les données (voir plus bas), puis :
 jupyternb37 notebook_students_mode_var.ipynb
 ```
 
@@ -21,6 +22,7 @@ Il faut avoir installé [git](https://git-scm.com/downloads) et [Miniforge](http
 ```bash
 git clone https://github.com/OnaiaSavary/TP_modes_variabilites_ENM.git
 cd TP_modes_variabilites_ENM
+# télécharger les données (voir plus bas), puis :
 conda env create -f environment.yml
 conda activate tp_modes
 jupyter notebook notebook_students_mode_var.ipynb
@@ -30,13 +32,17 @@ L'environnement ne se crée qu'une fois. Les fois suivantes, placez-vous dans `T
 
 Gardez une connexion internet : les traits de côte des cartes sont téléchargés à la première utilisation.
 
-## Téléchargement des gros fichiers de données
+## Téléchargement des données
 
-Deux fichiers sont trop volumineux pour le dépôt. **Une seule fois**, depuis le dossier `TP_modes_variabilites_ENM` et **avant de lancer le notebook**, exécutez :
+**Une seule fois**, depuis le dossier `TP_modes_variabilites_ENM` et **avant de lancer le notebook**, exécutez :
 
 ```bash
+curl -fL -o data/T_DJF.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/T_DJF.nc
+curl -fL -o data/SLP_DJF.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/SLP_DJF.nc
+curl -fL -o data/P_DJF.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/P_DJF.nc
 curl -fL -o data/era5_tas_monmean_sstgrid.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/era5_tas_monmean_sstgrid.nc
 curl -fL -o data/SST_anom.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/SST_anom.nc
+curl -fL -o data/oni.ascii.txt https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/oni.ascii.txt
 ```
 
 ## Rendu
