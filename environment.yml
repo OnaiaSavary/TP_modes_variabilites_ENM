@@ -1,0 +1,17 @@
+name: tp_modes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - xarray
+  - netcdf4
+  - eofs
+  - matplotlib
+  - cartopy
+  - pillow
+  - notebook
+  - ipywidgets
+  - tqdm
