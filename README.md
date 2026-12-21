@@ -11,7 +11,8 @@ Créez un répertoire sur votre ordinateur, ouvrez un terminal dans ce répertoi
 ```bash
 git clone https://github.com/OnaiaSavary/TP_modes_variabilites_ENM.git
 cd TP_modes_variabilites_ENM
-# télécharger les données (voir plus bas), puis :
+curl -fL -o data/era5_tas_monmean_sstgrid.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/era5_tas_monmean_sstgrid.nc
+curl -fL -o data/SST_anom.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/SST_anom.nc
 jupyternb37 notebook_students_mode_var.ipynb
 ```
 
@@ -22,7 +23,8 @@ Il faut avoir installé [git](https://git-scm.com/downloads) et [Miniforge](http
 ```bash
 git clone https://github.com/OnaiaSavary/TP_modes_variabilites_ENM.git
 cd TP_modes_variabilites_ENM
-# télécharger les données (voir plus bas), puis :
+curl -fL -o data/era5_tas_monmean_sstgrid.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/era5_tas_monmean_sstgrid.nc
+curl -fL -o data/SST_anom.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/SST_anom.nc
 conda env create -f environment.yml
 conda activate tp_modes
 jupyter notebook notebook_students_mode_var.ipynb
@@ -32,16 +34,7 @@ L'environnement ne se crée qu'une fois. Les fois suivantes, placez-vous dans `T
 
 Gardez une connexion internet : les traits de côte des cartes sont téléchargés à la première utilisation.
 
-## Téléchargement des gros fichiers de données
 
-La plupart des données sont déjà dans le dossier `data/`. Il reste deux fichiers à télécharger.
-
-**Une seule fois**, depuis le dossier `TP_modes_variabilites_ENM` et **avant de lancer le notebook**, exécutez :
-
-```bash
-curl -fL -o data/era5_tas_monmean_sstgrid.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/era5_tas_monmean_sstgrid.nc
-curl -fL -o data/SST_anom.nc https://github.com/OnaiaSavary/TP_modes_variabilites_ENM/releases/download/donnees/SST_anom.nc
-```
 
 ## Rendu
 
